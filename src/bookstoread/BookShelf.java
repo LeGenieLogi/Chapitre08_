@@ -2,6 +2,7 @@ package bookstoread;
 
 import java.util.ArrayList;
 
+import java.util.Arrays;
 import java.util.List;
 public class BookShelf {
     private final List<String> books = new ArrayList<>();
@@ -10,7 +11,7 @@ public class BookShelf {
         return books;
     }
 
-    public void add(String bookToAdd) {
-        books.add(bookToAdd);
+    public void add(String... booksToAdd) {
+        books.addAll(Arrays.asList(booksToAdd));
     }
 }
