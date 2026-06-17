@@ -16,6 +16,7 @@ public class bookshelfArrangedByUserProvidedCriteria {
     private Book effectiveJava;
     private Book codeComplete;
     private Book mythicalManMonth;
+    private Book cleanCode;
 
     @BeforeEach
     void init() {
@@ -26,6 +27,8 @@ public class bookshelfArrangedByUserProvidedCriteria {
                 LocalDate.of(2004, Month.JUNE, 9));
         mythicalManMonth = new Book("The Mythical Man-Month",
                 "Frederick Phillips Brooks", LocalDate.of(1975, Month.JANUARY, 1));
+        cleanCode = new Book("Clean Code", "Robert C. Martin",
+                LocalDate.of(2008, Month.AUGUST, 1));
     }
 
     @Test
